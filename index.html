@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buscar Livros</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Buscar Livros</h1>
+        <form id="livroform">
+            <div>
+                <label for="livro">Digite o Livro:</label>
+                <input type="text" id="livro">
+            </div>
+            <div>
+                <label for="autores">Autor(a)</label>
+                <input type="text" id="autores">
+            </div>
+            <div>
+                <label for="genero">Gênero</label>
+                <input type="text" id="genero">
+            </div>
+            <div>
+                <label for="classificacao">Classificação etária</label>
+                <input type="text" id="classificacao">
+            </div>
+            <div id="resultado"></div>
+            <div id="botoes">
+                <button type="submit" id="btnpesquisar">Buscar</button>
+                <button type="reset" id="btnlimpar">Limpar</button>
+            </div>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
